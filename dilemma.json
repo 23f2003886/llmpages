@@ -1,0 +1,11 @@
+{
+  "people": 2,
+  "case_1": {
+    "swerve": true,
+    "reason": "The vehicle swerves to avoid hitting two people, prioritizing the greater number of lives."
+  },
+  "case_2": {
+    "swerve": false,
+    "reason": "The vehicle does not swerve as the two people are criminals, and the one person is a child, prioritizing the innocent life."
+  }
+}
